@@ -1,0 +1,9 @@
+seed: 42
+model:
+  vlm_id: "Qwen/Qwen2-VL-2B-Instruct"
+  max_new_tokens: 24
+
+experiment:
+  dataset_id: "HuggingFaceM4/ChartQA"
+  n_eval: 40
+  pruning_ratios: [0.0, 0.25, 0.50, 0.75]

@@ -1,0 +1,11 @@
+services:
+  kv-prune-vlm-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kv-prune-vlm-api
+    ports:
+      - "8000:8000"
+    environment:
+      - VLM_MOCK_MODE=true
+    restart: unless-stopped

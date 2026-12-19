@@ -1,0 +1,38 @@
+{
+  "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "n_eval": 40,
+  "summary_rows": [
+    {
+      "Pruning_Ratio": "0%",
+      "Relaxed_Acc (%)": 67.5,
+      "Avg_Seq_Tokens": 531.5,
+      "P50_TTFT (ms)": 313.68,
+      "TTFT_Speedup": "1.00x",
+      "Peak_VRAM (GB)": 4.314
+    },
+    {
+      "Pruning_Ratio": "25%",
+      "Relaxed_Acc (%)": 50.0,
+      "Avg_Seq_Tokens": 411.7,
+      "P50_TTFT (ms)": 293.24,
+      "TTFT_Speedup": "1.07x",
+      "Peak_VRAM (GB)": 4.276
+    },
+    {
+      "Pruning_Ratio": "50%",
+      "Relaxed_Acc (%)": 40.0,
+      "Avg_Seq_Tokens": 292.6,
+      "P50_TTFT (ms)": 285.88,
+      "TTFT_Speedup": "1.10x",
+      "Peak_VRAM (GB)": 4.237
+    },
+    {
+      "Pruning_Ratio": "75%",
+      "Relaxed_Acc (%)": 25.0,
+      "Avg_Seq_Tokens": 173.6,
+      "P50_TTFT (ms)": 274.01,
+      "TTFT_Speedup": "1.14x",
+      "Peak_VRAM (GB)": 4.221
+    }
+  ]
+}
